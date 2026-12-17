@@ -1,0 +1,149 @@
+body{
+    background-color: azure;
+}
+*{box-sizing: border-box;}
+.cler {
+    clear: both;
+}
+.profile{
+    background-color:brown;
+    width: 60%;
+    margin: auto;
+    text-align: center;
+    border-radius: 30px;
+    padding: 40px 20px;
+    color:azure;
+    margin-bottom: 25px;
+}
+.profile-highlight{
+    color:rgba(255, 0, 51, 0.848);
+}
+.link__style{
+    
+    padding: 25px;
+}
+.link-style__item{
+    background-color:chocolate;
+    color: white;
+border: 1px solid white;
+padding: 12px 20px;
+border-radius: 20px;
+margin: 7px;
+}
+.about{
+    background-color:beige;
+    width:60%;
+    margin:auto;
+    border-radius:30px;
+    padding:30px 20px;
+    color: darkred;
+    margin-bottom: 25px;
+}
+.about img{
+    width:100px ;
+    border-radius: 60%;
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+.about-profile__item{
+    color:black;
+}
+.about-profile__item-highlight{
+    color: darkred;
+}
+.about-profile__item__link{
+    background-color: chocolate;
+color: white;
+border-radius:10px ;
+margin: 8px;
+padding: 10px 10px;
+}
+.skills{
+    background-color: beige;
+        width: 60%;
+        margin: auto;
+        border-radius: 30px;
+        padding:30px 20px;
+        margin-bottom: 25px;
+}
+.skills-highlight{
+    color:darkred;
+}
+.skills__item{
+    background-color:gainsboro;
+    border: 1px solid burlywood;
+    width: 20%;
+    border-radius: 20px;
+    color: black;
+    float: left;
+padding: 15px;
+box-sizing: border-box;
+margin:20px;
+}
+.skills__item__highlight{
+    color: crimson;
+}
+.experience{
+    background-color: beige;
+    width: 60%;
+    margin: auto;
+    border-radius: 30px;
+    padding: 25px 20px;
+    margin-bottom: 25px;
+}
+.experience-highlight{
+    color: darkred;
+}
+.experience-card{
+    background-color:gainsboro;
+    width:75%;
+    margin: auto;
+    padding: 50px 50px;
+    margin-bottom:20px;
+    border: 1px solid brown;
+    border-left: 8px brown solid;
+    border-radius: 20px;
+}
+.experience-card__highlight{
+    color: crimson;
+}
+.experience-card img{
+    width: 100px;
+    border-radius: 30px;
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+.contact{
+    background-color:brown;
+    width: 60%;
+    margin:auto;
+    border-radius: 30px;
+    padding: 30px 20px;
+    color: azure;
+    margin-bottom: 25px;
+}
+.contact__link-style{
+    background-color: chocolate;
+        color: azure;
+        border-radius: 10px;
+        margin: 8px;
+        padding: 10px 10px;
+        border: 1px solid white;
+}
+.copyright{
+    background-color:maroon;
+    width: 60%;
+    border-radius: 25px;
+    padding: 10px 20px ;
+    margin: auto;
+    text-align: center;
+    color: azure;
+}
+.copyright-highlight{
+    color: blue;
+}
+a{
+    text-decoration: none;
+}
